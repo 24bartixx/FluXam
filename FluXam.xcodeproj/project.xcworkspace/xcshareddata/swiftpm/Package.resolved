@@ -1,0 +1,60 @@
+{
+  "originHash" : "72b7e189e1fbe971b5dd1eb253f417d2daeee5b574399e7133fde4ccc50cd247",
+  "pins" : [
+    {
+      "identity" : "dotenvy",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/juri/dotenvy.git",
+      "state" : {
+        "revision" : "448b452aeb12f8a49264b912f76f40d76093af3a",
+        "version" : "0.3.0"
+      }
+    },
+    {
+      "identity" : "openai",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MacPaw/OpenAI",
+      "state" : {
+        "revision" : "28884fcfb15946b119b6eb3498e5a900c1d8d595",
+        "version" : "0.4.7"
+      }
+    },
+    {
+      "identity" : "swift-argument-parser",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-argument-parser.git",
+      "state" : {
+        "revision" : "cdd0ef3755280949551dc26dee5de9ddeda89f54",
+        "version" : "1.6.2"
+      }
+    },
+    {
+      "identity" : "swift-http-types",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-http-types",
+      "state" : {
+        "revision" : "45eb0224913ea070ec4fba17291b9e7ecf4749ca",
+        "version" : "1.5.1"
+      }
+    },
+    {
+      "identity" : "swift-openapi-runtime",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-openapi-runtime",
+      "state" : {
+        "revision" : "7722cf8eac05c1f1b5b05895b04cfcc29576d9be",
+        "version" : "1.8.3"
+      }
+    },
+    {
+      "identity" : "talkify",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tornikegomareli/Talkify",
+      "state" : {
+        "revision" : "ea3c277fddddc08e193b1f01140d4f21d84385bc",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
